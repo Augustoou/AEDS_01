@@ -7,7 +7,7 @@
 <p align="center">
   <b>🇧🇷 Português</b>
   &nbsp;·&nbsp;
-  <a href="README.en">🇺🇸 English</a>
+  <a href="README.en.md">🇺🇸 English</a>
 </p>
 
 <p align="center">
