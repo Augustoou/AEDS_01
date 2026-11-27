@@ -1,4 +1,3 @@
-// Matricula: 1618056           Nome: João Pedro Augusto de Souza
 
 #include "io.h"
 
