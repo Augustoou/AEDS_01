@@ -1,4 +1,3 @@
-// Nome: Joao Pedro Augusto de Souza  Matricula: 911589
 
 #include "io.h"
 
