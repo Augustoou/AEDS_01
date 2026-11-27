@@ -1,4 +1,3 @@
-//Matricula: 911589 Nome: João Pedro Augusto de Souza
 
 #include "io.h"
 int funcao_01(int n,int x,int soma,int dois){
