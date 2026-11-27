@@ -1,4 +1,4 @@
-// Matricula: 1618056      Nome: João Pedro Augusto
+
 #include "io.h"
 
 int cadeia(char palavra[]){
