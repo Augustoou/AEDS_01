@@ -1,11 +1,4 @@
-// Nome: João Pedro Augusto        Matricula: 911589
-
 #include "io.h"
-#include <iostream>
-#include <fstream>
-#include <string>
-#include <cstdlib>
-#include <ctime>
 
 typedef struct s_int_Array{
 
