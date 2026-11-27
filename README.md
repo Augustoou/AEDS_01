@@ -7,7 +7,7 @@
 <p align="center">
   <b>🇧🇷 Português</b>
   &nbsp;·&nbsp;
-  <a href="README.en.md">🇺🇸 English</a>
+  <a href="README.en">🇺🇸 English</a>
 </p>
 
 <p align="center">
@@ -120,16 +120,3 @@ lista01.exe
 - Código escrito em **português** (variáveis e comentários), seguindo o padrão das aulas
 - Entrada e saída via terminal com `scanf` / `printf`
 - Cada arquivo é autocontido: não há dependências entre as listas
-
----
-
-## 📌 Observações
-
-> ⚠️ Os códigos aqui são **soluções pessoais** feitas para estudo.
-> Se você é da disciplina: use como referência, mas resolva por conta própria — é assim que se aprende. 🙂
-
----
-
-<p align="center">
-  Feito com ☕ e muitos <code>printf</code> de debug.
-</p>
