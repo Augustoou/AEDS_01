@@ -1,4 +1,3 @@
-    // matricula: 1618056   Nome: João Pedro Augusto
     #include "io.h"
     void Extra_01(void){
         // Variaveis iniciais
