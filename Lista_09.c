@@ -1,5 +1,3 @@
-// Nome: João Pedro Augusto   Matricula: 911589
-// fiz matriz com malloc para eu treinar
 
 #include "io.h"
 
