@@ -1,5 +1,4 @@
 #include "io.h"
-// Matricula 1618056 Nome Joao Pedro Augusto
 int nao_simbulo2(char palavra[],int tamanho){
     
     int inicio = 0;
